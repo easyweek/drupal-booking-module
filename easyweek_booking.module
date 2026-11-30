@@ -1,0 +1,36 @@
+<?php
+
+/**
+ * @file
+ * Hook implementations for Drupal 10, which has no hook classes.
+ */
+
+declare(strict_types=1);
+
+use Drupal\Core\Hook\Attribute\LegacyHook;
+use Drupal\Core\Routing\RouteMatchInterface;
+use Drupal\easyweek_booking\Hook\EasyweekBookingHooks;
+
+/**
+ * Implements hook_help().
+ */
+#[LegacyHook]
+function easyweek_booking_help(string $route_name, RouteMatchInterface $route_match): ?string {
+  return \Drupal::service(EasyweekBookingHooks::class)->help($route_name, $route_match);
+}
+
+/**
+ * Implements hook_theme().
+ */
+#[LegacyHook]
+function easyweek_booking_theme(): array {
+  return \Drupal::service(EasyweekBookingHooks::class)->theme();
+}
+
+/**
+ * Implements hook_page_attachments().
+ */
+#[LegacyHook]
+function easyweek_booking_page_attachments(array &$attachments): void {
+  \Drupal::service(EasyweekBookingHooks::class)->pageAttachments($attachments);
+}

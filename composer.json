@@ -1,0 +1,29 @@
+{
+    "name": "drupal/easyweek_booking",
+    "description": "Online appointment booking with EasyWeek: a floating Book now button on every page and a booking form block.",
+    "type": "drupal-module",
+    "license": "GPL-2.0-or-later",
+    "keywords": [
+        "Drupal",
+        "booking",
+        "appointments",
+        "online booking",
+        "scheduling",
+        "EasyWeek"
+    ],
+    "homepage": "https://www.drupal.org/project/easyweek_booking",
+    "authors": [
+        {
+            "name": "EasyWeek",
+            "homepage": "https://easyweek.io/business"
+        }
+    ],
+    "support": {
+        "issues": "https://www.drupal.org/project/issues/easyweek_booking",
+        "source": "https://git.drupalcode.org/project/easyweek_booking",
+        "docs": "https://support.easyweek.io"
+    },
+    "require": {
+        "drupal/core": "^10.6 || ^11.3 || ^12"
+    }
+}

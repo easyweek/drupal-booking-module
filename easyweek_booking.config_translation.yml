@@ -1,0 +1,5 @@
+easyweek_booking.settings:
+  title: 'EasyWeek Booking'
+  base_route_name: easyweek_booking.settings
+  names:
+    - easyweek_booking.settings

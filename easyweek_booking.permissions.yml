@@ -1,0 +1,4 @@
+administer easyweek booking:
+  title: 'Administer EasyWeek Booking'
+  description: 'Change the booking link and the floating button. The booking link decides which host the booking script is loaded from.'
+  restrict access: true

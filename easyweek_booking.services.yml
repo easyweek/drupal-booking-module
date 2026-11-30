@@ -1,0 +1,5 @@
+services:
+  # Declared for Drupal 10, where hook classes are not registered by core.
+  Drupal\easyweek_booking\Hook\EasyweekBookingHooks:
+    class: Drupal\easyweek_booking\Hook\EasyweekBookingHooks
+    arguments: ['@config.factory', '@router.admin_context']

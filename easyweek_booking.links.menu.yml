@@ -1,0 +1,5 @@
+easyweek_booking.settings:
+  title: 'EasyWeek Booking'
+  description: 'Set your booking link and the floating booking button.'
+  parent: system.admin_config_services
+  route_name: easyweek_booking.settings

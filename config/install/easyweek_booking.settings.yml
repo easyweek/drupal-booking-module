@@ -1,0 +1,7 @@
+langcode: en
+url: ''
+floating_button: true
+button_text: 'Book now'
+show_text: true
+position: right
+button_background: ''

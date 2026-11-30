@@ -1,0 +1,4 @@
+# Words of this project that the default dictionaries do not know.
+colour
+easyweek
+noopener

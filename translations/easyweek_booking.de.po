@@ -1,0 +1,189 @@
+# German translation of EasyWeek Booking (easyweek_booking).
+# Copyright (c) EasyWeek GmbH
+# This file is distributed under the same license as the module, GPL-2.0-or-later.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: EasyWeek Booking (1.0.x)\n"
+"POT-Creation-Date: 2026-11-30 00:00+0000\n"
+"PO-Revision-Date: 2026-11-30 00:00+0000\n"
+"Language-Team: German\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: easyweek_booking.info.yml
+msgid "Online appointment booking with EasyWeek: a floating Book now button on every page and a booking form block."
+msgstr "Online-Terminbuchung mit EasyWeek: ein schwebender Button „Jetzt buchen“ auf jeder Seite und ein Block mit dem Buchungsformular."
+
+#: easyweek_booking.links.menu.yml
+msgid "Set your booking link and the floating booking button."
+msgstr "Buchungslink und schwebenden Buchungsbutton einstellen."
+
+#: easyweek_booking.permissions.yml
+msgid "Administer EasyWeek Booking"
+msgstr "EasyWeek Booking verwalten"
+
+#: easyweek_booking.permissions.yml
+msgid "Change the booking link and the floating button. The booking link decides which host the booking script is loaded from."
+msgstr "Buchungslink und schwebenden Button ändern. Der Buchungslink bestimmt, von welchem Host das Buchungsskript geladen wird."
+
+#: config/schema/easyweek_booking.schema.yml
+msgid "EasyWeek Booking settings"
+msgstr "Einstellungen von EasyWeek Booking"
+
+#: config/schema/easyweek_booking.schema.yml src/Form/SettingsForm.php src/Plugin/Block/BookingFormBlock.php
+msgid "Booking link"
+msgstr "Buchungslink"
+
+#: config/schema/easyweek_booking.schema.yml src/Form/SettingsForm.php src/Hook/EasyweekBookingHooks.php
+msgid "Floating button"
+msgstr "Schwebender Button"
+
+#: config/schema/easyweek_booking.schema.yml src/Form/SettingsForm.php
+msgid "Button text"
+msgstr "Text des Buttons"
+
+#: config/schema/easyweek_booking.schema.yml src/Form/SettingsForm.php
+msgid "Show the text next to the icon"
+msgstr "Text neben dem Symbol anzeigen"
+
+#: config/schema/easyweek_booking.schema.yml src/Form/SettingsForm.php
+msgid "Button position"
+msgstr "Position des Buttons"
+
+#: config/schema/easyweek_booking.schema.yml src/Form/SettingsForm.php
+msgid "Button colour"
+msgstr "Farbe des Buttons"
+
+#: config/schema/easyweek_booking.schema.yml
+msgid "EasyWeek booking form block"
+msgstr "Block mit dem EasyWeek-Buchungsformular"
+
+#: config/schema/easyweek_booking.schema.yml src/Plugin/Block/BookingFormBlock.php
+msgid "Show as"
+msgstr "Anzeigen als"
+
+#: config/schema/easyweek_booking.schema.yml src/Plugin/Block/BookingFormBlock.php
+msgid "Width"
+msgstr "Breite"
+
+#: config/schema/easyweek_booking.schema.yml src/Plugin/Block/BookingFormBlock.php
+msgid "Height"
+msgstr "Höhe"
+
+#: config/schema/easyweek_booking.schema.yml src/Plugin/Block/BookingFormBlock.php
+msgid "Link text"
+msgstr "Text des Links"
+
+#: config/schema/easyweek_booking.schema.yml src/Plugin/Block/BookingFormBlock.php
+msgid "Form title"
+msgstr "Titel des Formulars"
+
+#: config/install/easyweek_booking.settings.yml src/Plugin/Block/BookingFormBlock.php
+msgid "Book now"
+msgstr "Jetzt buchen"
+
+#: src/Plugin/Validation/Constraint/BookingLinkConstraint.php src/Plugin/Block/BookingFormBlock.php
+msgid "The booking link must start with https://, for example https://booking.easyweek.io/your-company."
+msgstr "Der Buchungslink muss mit https:// beginnen, zum Beispiel https://booking.easyweek.io/your-company."
+
+#: src/Plugin/Validation/Constraint/BookingLinkConstraint.php
+msgctxt "Validation"
+msgid "EasyWeek booking link"
+msgstr "EasyWeek-Buchungslink"
+
+#: src/Plugin/Validation/Constraint/HexColorConstraint.php
+msgid "The button colour must be a hex colour such as #58B44B, or empty."
+msgstr "Die Farbe des Buttons muss eine Hex-Farbe wie #58B44B sein oder leer bleiben."
+
+#: src/Plugin/Validation/Constraint/HexColorConstraint.php
+msgctxt "Validation"
+msgid "EasyWeek button colour"
+msgstr "Farbe des EasyWeek-Buttons"
+
+#: src/Hook/EasyweekBookingHooks.php
+msgid "EasyWeek Booking adds the online booking form of <a href=\":easyweek\">EasyWeek</a> to your site. Clients pick a service, a specialist and a free time and book without leaving your site."
+msgstr "EasyWeek Booking bindet das Online-Buchungsformular von <a href=\":easyweek\">EasyWeek</a> in Ihre Website ein. Kunden wählen eine Leistung, eine Fachkraft und einen freien Termin und buchen, ohne Ihre Website zu verlassen."
+
+#: src/Hook/EasyweekBookingHooks.php
+msgid "Paste your booking link on the <a href=\":settings\">EasyWeek Booking settings page</a>. The booking button then shows in the corner of every page, and a click opens the booking form on top of the page."
+msgstr "Fügen Sie Ihren Buchungslink auf der <a href=\":settings\">Einstellungsseite von EasyWeek Booking</a> ein. Der Buchungsbutton erscheint dann in der Ecke jeder Seite, und ein Klick öffnet das Buchungsformular über der Seite."
+
+#: src/Hook/EasyweekBookingHooks.php
+msgid "Booking form inside a page"
+msgstr "Buchungsformular in einer Seite"
+
+#: src/Hook/EasyweekBookingHooks.php
+msgid "Place the block <em>EasyWeek booking form</em> in a region of your theme. It shows the booking form inside the page, over the full height of the screen, or as a link that opens the booking form."
+msgstr "Platzieren Sie den Block <em>EasyWeek-Buchungsformular</em> in einer Region Ihres Themes. Er zeigt das Buchungsformular in der Seite, über die volle Bildschirmhöhe oder als Link, der das Buchungsformular öffnet."
+
+#: src/Hook/EasyweekBookingHooks.php
+msgid "Your own buttons and links"
+msgstr "Eigene Buttons und Links"
+
+#: src/Hook/EasyweekBookingHooks.php
+msgid "Any element with the class <code>easyweek-booking-button</code> opens the booking form, for example a menu link."
+msgstr "Jedes Element mit der Klasse <code>easyweek-booking-button</code> öffnet das Buchungsformular, zum Beispiel ein Menülink."
+
+#: src/Hook/EasyweekBookingHooks.php
+msgid "The booking button shows on every page once the booking link is saved. To show the booking form inside a page, place the block <em>EasyWeek booking form</em>."
+msgstr "Der Buchungsbutton erscheint auf jeder Seite, sobald der Buchungslink gespeichert ist. Um das Buchungsformular in einer Seite anzuzeigen, platzieren Sie den Block <em>EasyWeek-Buchungsformular</em>."
+
+#: src/Form/SettingsForm.php
+msgid "Copy your booking link from your EasyWeek account: Integrations and Apps › Booking Widget. <a href=\":account\" target=\"_blank\" rel=\"noopener\">Open my EasyWeek account</a>"
+msgstr "Kopieren Sie Ihren Buchungslink aus Ihrem EasyWeek-Konto: Integrationen und Apps › Buchungs-Widget. <a href=\":account\" target=\"_blank\" rel=\"noopener\">Mein EasyWeek-Konto öffnen</a>"
+
+#: src/Form/SettingsForm.php
+msgid "Show the booking button in the corner of every page"
+msgstr "Den Buchungsbutton in der Ecke jeder Seite anzeigen"
+
+#: src/Form/SettingsForm.php
+msgid "Bottom right"
+msgstr "Unten rechts"
+
+#: src/Form/SettingsForm.php
+msgid "Bottom left"
+msgstr "Unten links"
+
+#: src/Form/SettingsForm.php
+msgid "A hex colour such as #58B44B. Leave it empty for the EasyWeek green."
+msgstr "Eine Hex-Farbe wie #58B44B. Leer lassen für das EasyWeek-Grün."
+
+#: src/Plugin/Block/BookingFormBlock.php
+msgid "EasyWeek booking form"
+msgstr "EasyWeek-Buchungsformular"
+
+#: src/Plugin/Block/BookingFormBlock.php
+msgid "Online booking"
+msgstr "Online-Buchung"
+
+#: src/Plugin/Block/BookingFormBlock.php
+msgid "Booking form inside the page"
+msgstr "Buchungsformular in der Seite"
+
+#: src/Plugin/Block/BookingFormBlock.php
+msgid "Booking form over the full height of the screen"
+msgstr "Buchungsformular über die volle Bildschirmhöhe"
+
+#: src/Plugin/Block/BookingFormBlock.php
+msgid "Link that opens the booking form"
+msgstr "Link, der das Buchungsformular öffnet"
+
+#: src/Plugin/Block/BookingFormBlock.php
+msgid "Leave it empty to use the booking link from the EasyWeek Booking settings. A deeper link opens a location or a service straight away, for example https://booking.easyweek.io/your-company/123/456."
+msgstr "Leer lassen, um den Buchungslink aus den Einstellungen von EasyWeek Booking zu verwenden. Ein tieferer Link öffnet direkt einen Standort oder eine Leistung, zum Beispiel https://booking.easyweek.io/your-company/123/456."
+
+#: src/Plugin/Block/BookingFormBlock.php
+msgid "pixels"
+msgstr "Pixel"
+
+#: src/Plugin/Block/BookingFormBlock.php
+msgid "Screen readers announce it. It is not shown on the page."
+msgstr "Screenreader lesen ihn vor. Auf der Seite wird er nicht angezeigt."
+
+#: src/Plugin/Block/BookingFormBlock.php
+msgid "EasyWeek Booking: set your booking link in the settings or in the block itself."
+msgstr "EasyWeek Booking: Tragen Sie Ihren Buchungslink in den Einstellungen oder im Block selbst ein."

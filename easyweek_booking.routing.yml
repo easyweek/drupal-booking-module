@@ -1,0 +1,7 @@
+easyweek_booking.settings:
+  path: '/admin/config/services/easyweek-booking'
+  defaults:
+    _form: '\Drupal\easyweek_booking\Form\SettingsForm'
+    _title: 'EasyWeek Booking'
+  requirements:
+    _permission: 'administer easyweek booking'

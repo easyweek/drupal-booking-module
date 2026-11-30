@@ -1,0 +1,70 @@
+easyweek_booking.settings:
+  type: config_object
+  label: 'EasyWeek Booking settings'
+  constraints:
+    FullyValidatable: ~
+  mapping:
+    url:
+      type: string
+      label: 'Booking link'
+      constraints:
+        EasyweekBookingLink: []
+    floating_button:
+      type: boolean
+      label: 'Floating button'
+    button_text:
+      type: label
+      label: 'Button text'
+    show_text:
+      type: boolean
+      label: 'Show the text next to the icon'
+    position:
+      type: string
+      label: 'Button position'
+      constraints:
+        Choice:
+          choices:
+            - right
+            - left
+    button_background:
+      type: string
+      label: 'Button colour'
+      constraints:
+        EasyweekBookingHexColor: []
+
+block.settings.easyweek_booking_form:
+  type: block_settings
+  label: 'EasyWeek booking form block'
+  mapping:
+    type:
+      type: string
+      label: 'Show as'
+      constraints:
+        Choice:
+          choices:
+            - embed
+            - page
+            - button
+    url:
+      type: string
+      label: 'Booking link'
+      constraints:
+        EasyweekBookingLink: []
+    width:
+      type: integer
+      label: 'Width'
+      constraints:
+        Range:
+          min: 1
+    height:
+      type: integer
+      label: 'Height'
+      constraints:
+        Range:
+          min: 1
+    text:
+      type: required_label
+      label: 'Link text'
+    title:
+      type: required_label
+      label: 'Form title'
