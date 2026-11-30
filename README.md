@@ -57,10 +57,8 @@ information, see
 1. Add the module: `composer require drupal/easyweek_booking`
 1. Enable it on the Extend page, or with Drush: `drush en easyweek_booking`
 
-Until the project page on drupal.org is live, take the module from GitHub:
-download
-[the zip](https://github.com/easyweek/drupal-booking-module/archive/refs/heads/main.zip),
-unpack it as `modules/custom/easyweek_booking` and enable it the same way.
+The code is mirrored on GitHub:
+[easyweek/drupal-booking-module](https://github.com/easyweek/drupal-booking-module).
 
 
 ## Configuration

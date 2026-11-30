@@ -3,7 +3,8 @@
 Draft for the form at <https://www.drupal.org/project/add> (Module). The
 sections follow the
 [project page template](https://www.drupal.org/docs/develop/managing-a-drupalorg-theme-module-or-distribution-project/documenting-your-project-0)
-of drupal.org. Nothing here is published yet.
+of drupal.org. The project page was created with these texts on 2026-12-01:
+<https://www.drupal.org/project/easyweek_booking>.
 
 ## Form fields
 
