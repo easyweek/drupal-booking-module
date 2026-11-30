@@ -6,6 +6,8 @@ page, booking buttons and links, a booking form inside a page, and a full
 booking page. Clients book a service, a specialist and a free time without
 leaving your site.
 
+![The EasyWeek booking form opened on top of a website page](https://userstatic.com/f/34655d89-8c98-4e88-a628-434a0ff1e104.png)
+
 For a full description of the module, visit the
 [project page](https://www.drupal.org/project/easyweek_booking).
 
